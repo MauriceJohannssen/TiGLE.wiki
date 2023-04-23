@@ -4,7 +4,7 @@
 
 ## Comparing Frametimes of Shadowmapping and CSM
 
-![Frametimes](https://user-images.githubusercontent.com/60900273/233836907-6b198973-093c-4a65-bffc-6d8fcf6278ec.png)
+![Frametimes](https://user-images.githubusercontent.com/60900273/233839612-edf6c0a7-5689-41f8-b4e3-2888a6ca7c3c.png)
 
 ## Comparing PCF using Shadowmapping and CSM
 
