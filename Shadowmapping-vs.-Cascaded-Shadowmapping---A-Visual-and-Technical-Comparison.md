@@ -9,14 +9,12 @@
 ## Comparing PCF using Shadowmapping and CSM
 
 ### Shadowmapping
-<img src="https://user-images.githubusercontent.com/60900273/233836940-b9b16622-d428-4fce-a32e-aee16a79b4f9.png" width="290" height="180">
-<img src="https://user-images.githubusercontent.com/60900273/233836944-6423778c-6c2b-4a49-b96a-3983c3cdee10.png" width="290" height="180">
-<img src="https://user-images.githubusercontent.com/60900273/233836946-c14ba10b-f0f7-45a1-bc61-33443740307c.png" width="290" height="180">
+![SM_PCF_C](https://user-images.githubusercontent.com/60900273/233839455-885e0645-089f-4cb0-94d8-5d846573e08b.png)
+![SM_Types - Copy](https://user-images.githubusercontent.com/60900273/233839461-06cb8808-130b-4e1e-abae-d0bf7aaf4271.png)
 
 ### Cascaded Shadowmapping
-<img src="https://user-images.githubusercontent.com/60900273/233838079-14f4d236-86ca-46bc-9d43-eb60980c7289.png" width="290" height="180">
-<img src="https://user-images.githubusercontent.com/60900273/233838081-7d16537e-4856-4bdd-9c5d-b9e601ccea7d.png" width="290" height="180">
-<img src="https://user-images.githubusercontent.com/60900273/233837785-052f1a84-b396-4782-9a8b-30cc8f7367ac.png" width="290" height="180">
+![CSM_PCF_C](https://user-images.githubusercontent.com/60900273/233839458-475d327d-69b3-499e-84c5-82c4b6e61044.png)
+![SM_Types - Copy](https://user-images.githubusercontent.com/60900273/233839463-ca619abc-dbaf-4add-8c40-52af7f961aed.png)
 
 ## Analysis
 
