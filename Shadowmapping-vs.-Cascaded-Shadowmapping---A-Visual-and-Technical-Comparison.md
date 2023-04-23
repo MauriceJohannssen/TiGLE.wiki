@@ -9,9 +9,9 @@
 ## Comparing PCF using Shadowmapping and CSM
 
 ### Shadowmapping
-<img src="https://user-images.githubusercontent.com/60900273/233836940-b9b16622-d428-4fce-a32e-aee16a79b4f9.png" width="400" height="400">
-<img src="https://user-images.githubusercontent.com/60900273/233836944-6423778c-6c2b-4a49-b96a-3983c3cdee10.png" width="400" height="400">
-<img src="https://user-images.githubusercontent.com/60900273/233836946-c14ba10b-f0f7-45a1-bc61-33443740307c.png" width="400" height="400">
+<img src="https://user-images.githubusercontent.com/60900273/233836940-b9b16622-d428-4fce-a32e-aee16a79b4f9.png" width="300" height="200">
+<img src="https://user-images.githubusercontent.com/60900273/233836944-6423778c-6c2b-4a49-b96a-3983c3cdee10.png" width="300" height="200">
+<img src="https://user-images.githubusercontent.com/60900273/233836946-c14ba10b-f0f7-45a1-bc61-33443740307c.png" width="300" height="200">
 ![SM_Types - Copy](https://user-images.githubusercontent.com/60900273/233837721-01c31366-729b-4cf0-a042-7c8bbb6844ce.png)
 
 ### Cascaded Shadowmapping
