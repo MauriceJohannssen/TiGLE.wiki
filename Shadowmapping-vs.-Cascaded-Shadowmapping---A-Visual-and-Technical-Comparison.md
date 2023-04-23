@@ -2,11 +2,11 @@
 
 ## Brief Description
 
-## Comparing Frametimes of Shadowmapping and Cascaded Shadowmapping
+## Comparing Frametimes of Shadowmapping and CSM
 
 ![Frametimes](https://user-images.githubusercontent.com/60900273/233836907-6b198973-093c-4a65-bffc-6d8fcf6278ec.png)
 
-## Comparing PCF using Shadowmapping and Cascaded Shadowmapping
+## Comparing PCF using Shadowmapping and CSM
 
 ### Shadowmapping
 ![SM_NoPCF_C](https://user-images.githubusercontent.com/60900273/233836940-b9b16622-d428-4fce-a32e-aee16a79b4f9.png)
