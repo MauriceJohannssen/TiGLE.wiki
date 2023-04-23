@@ -15,11 +15,8 @@
 ### Cascaded Shadowmapping
 ![CSM_NoPCF_C](https://user-images.githubusercontent.com/60900273/233836976-4175f6a2-de75-4b17-b34f-239faebfd2d7.png)
 ![CSM_1xPCF_C](https://user-images.githubusercontent.com/60900273/233836977-0efc3599-7b6d-4fb8-b0dd-d337dc881595.png)
-![CSM_2xPCF](https://user-images.githubusercontent.com/60900273/233837743-85f726e2-cdce-4d11-9ab8-d42e46e40f0f.png)
+![CSM_2xPCF_C](https://user-images.githubusercontent.com/60900273/233837785-052f1a84-b396-4782-9a8b-30cc8f7367ac.png)
 ![CSM_Types](https://user-images.githubusercontent.com/60900273/233837744-b6ace2b2-dcfe-4b03-b3a2-e4791ef196ef.png)
-
-
-
 
 ## Analysis
 
