@@ -14,7 +14,7 @@
 
 ### Cascaded Shadowmapping
 ![CSM_PCF_C](https://user-images.githubusercontent.com/60900273/233839513-a50044b2-a04b-4952-9626-915191d7abee.png)
-![CSM_Types](https://user-images.githubusercontent.com/60900273/233839516-f83e5a88-1545-4e66-b8a5-243bd58d36ba.png)
+![CSM_Types](https://user-images.githubusercontent.com/60900273/233839543-c4afd851-50df-4d3f-8380-616e5bad27f0.png)
 
 
 
