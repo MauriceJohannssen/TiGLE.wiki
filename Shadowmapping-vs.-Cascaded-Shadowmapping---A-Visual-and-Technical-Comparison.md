@@ -6,7 +6,9 @@
 
 ## Comparing PCF using Shadowmapping and Cascaded Shadowmapping
 
-### Shadowmapping 
+### Shadowmapping
+:-------------------------:|:-------------------------:
+![SM_NoPCF_C](https://user-images.githubusercontent.com/60900273/233836940-b9b16622-d428-4fce-a32e-aee16a79b4f9.png)  |  ![SM_1xPCF_C](https://user-images.githubusercontent.com/60900273/233836944-6423778c-6c2b-4a49-b96a-3983c3cdee10.png)
 
 ![SM_NoPCF_C](https://user-images.githubusercontent.com/60900273/233836940-b9b16622-d428-4fce-a32e-aee16a79b4f9.png)
 ![SM_1xPCF_C](https://user-images.githubusercontent.com/60900273/233836944-6423778c-6c2b-4a49-b96a-3983c3cdee10.png)
