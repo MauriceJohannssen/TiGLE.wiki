@@ -17,7 +17,6 @@
 <img src="https://user-images.githubusercontent.com/60900273/233838079-14f4d236-86ca-46bc-9d43-eb60980c7289.png" width="290" height="180">
 <img src="https://user-images.githubusercontent.com/60900273/233838081-7d16537e-4856-4bdd-9c5d-b9e601ccea7d.png" width="290" height="180">
 <img src="https://user-images.githubusercontent.com/60900273/233837785-052f1a84-b396-4782-9a8b-30cc8f7367ac.png" width="290" height="180">
-![CSM_Types](https://user-images.githubusercontent.com/60900273/233837744-b6ace2b2-dcfe-4b03-b3a2-e4791ef196ef.png)
 
 ## Analysis
 
