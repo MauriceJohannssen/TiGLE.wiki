@@ -15,8 +15,8 @@
 ![SM_Types - Copy](https://user-images.githubusercontent.com/60900273/233837721-01c31366-729b-4cf0-a042-7c8bbb6844ce.png)
 
 ### Cascaded Shadowmapping
-![CSM_NoPCF](https://user-images.githubusercontent.com/60900273/233838033-fec87e77-75d0-44a2-ab18-ec08ab940369.png)
-![CSM_1xPCF](https://user-images.githubusercontent.com/60900273/233838037-8c6ee83e-b42a-4f8e-abed-db8e60bd4840.png)
+![CSM_NoPCF_C](https://user-images.githubusercontent.com/60900273/233838079-14f4d236-86ca-46bc-9d43-eb60980c7289.png)
+![CSM_1xPCF_C](https://user-images.githubusercontent.com/60900273/233838081-7d16537e-4856-4bdd-9c5d-b9e601ccea7d.png)
 ![CSM_2xPCF_C](https://user-images.githubusercontent.com/60900273/233837785-052f1a84-b396-4782-9a8b-30cc8f7367ac.png)
 ![CSM_Types](https://user-images.githubusercontent.com/60900273/233837744-b6ace2b2-dcfe-4b03-b3a2-e4791ef196ef.png)
 
