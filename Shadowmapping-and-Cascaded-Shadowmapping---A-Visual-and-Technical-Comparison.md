@@ -7,19 +7,26 @@ Shadow mapping is a widely used technique in computer graphics for rendering sha
 
 Cascaded shadow mapping is an extension of the basic shadow mapping technique, aiming to address some of its limitations, such as resolution constraints and aliasing artifacts. It achieves this by dividing the camera's view frustum into multiple slices or cascades, each with its own shadow map. This results in improved shadow quality for objects closer to the camera while maintaining acceptable performance levels.
 
+**Relevance:**
+Besides other emerging technologies, shadow mapping and cascaded shadow mapping are still the go-to techniques to create efficient and believable shadows in rasterized graphics. Even the most recent games use cascaded shadow mapping to a great extent, though it is important to mention that these implementations are more advanced than what is presented here. These games include Red Dead Redemption 2 (Linneman, 2018) and Metro Exodus (4A Games, 2021).
+There is a great range of approaches and practical solutions that were developed to tackle the subtle issues that arise when using shadow mapping, like the way the view frustum is split, and shadow filtering techniques or soft shadows are produced, such as exponential soft shadows (Shen et al., 2013).
+
 **Other shadow rendering techniques include:**
 
 * **Stencil shadow volumes:** This method uses the geometry of the scene to create shadow volumes, which are extrusions of the object's silhouette away from the light source. The stencil buffer is then used to determine whether a pixel is inside or outside the shadow volume, creating precise shadows. However, this technique can be computationally expensive, especially for complex scenes.
 
 * **Ray tracing:** Ray tracing simulates the physics of light by tracing rays from the camera through the scene, calculating the interaction of the rays with the scene's objects. This method produces highly realistic shadows and global illumination but often comes with significant computational costs, making it less suitable for real-time applications.
 
+**Evaluation Proposal:** Implement shadow mapping and cascaded shadow mapping in the already existing rendering framework I have worked on during the ACMGT minor. I plan to compare both techniques based on visual quality, performance impacts, and necessary resources and their scaling behavior on (1) increasingly complex scenes and varying map resolutions and (2) when softening shadows using percentage-closer filtering (PCF) on a variable quantity of lights.
+
 **References:**
 The current implementation is based on a multitude of tutorials such as [Cascaded Shadowmapping on LearnOpenGL](https://learnopengl.com/Guest-Articles/2021/CSM) and [Tutorial 16: Shadow mapping on opengl-tutorial](https://www.opengl-tutorial.org/intermediate-tutorials/tutorial-16-shadow-mapping/) and [Common Techniques to Improve Shadow Depth Maps by Mircosoft](https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps)
 
-**Evaluation Proposal:** Implement shadow mapping and cascaded shadow mapping in the already existing rendering framework I have worked on during the ACMGT minor. I plan to compare both techniques based on visual quality, performance impacts, and necessary resources and their scaling behavior on (1) increasingly complex scenes and varying map resolutions and (2) when softening shadows using percentage-closer filtering (PCF) on a variable quantity of lights.
+* Linneman, J. (2018, October 25). Red Dead Redemption 2 analysis: A once-in-a-generation technological achievement. Eurogamer.net. Retrieved April 23, 2023, from https://www.eurogamer.net/digitalfoundry-2018-red-dead-redemption-2-tech-analysis
 
-**Relevance:**
+* 4A Games. (2021, November 2). In-depth technical dive into Metro Exodus PC Enhanced Edition. 4A Games. Retrieved April 23, 2023, from https://www.4a-games.com.mt/4a-dna/in-depth-technical-dive-into-metro-exodus-pc-enhanced-edition
 
+* Shen, L., Feng, J., &amp; Yang, B. (2013). Exponential soft shadow mapping - Zhejiang University. Exponential Soft Shadow Mapping. Retrieved April 24, 2023, from http://www.cad.zju.edu.cn/home/jqfeng/papers/Exponential%20Soft%20Shadow%20Mapping.pdf 
 
 ## Comparing Frametimes of Shadowmapping and CSM
 
