@@ -32,6 +32,8 @@ The current implementation is based on a multitude of tutorials such as [Cascade
 
 ![Frametimes](https://user-images.githubusercontent.com/60900273/233839612-edf6c0a7-5689-41f8-b4e3-2888a6ca7c3c.png)
 
+### Analysis
+
 ## Comparing PCF using Shadowmapping and CSM
 
 ### Shadowmapping
@@ -42,8 +44,4 @@ The current implementation is based on a multitude of tutorials such as [Cascade
 ![CSM_PCF_C](https://user-images.githubusercontent.com/60900273/233839513-a50044b2-a04b-4952-9626-915191d7abee.png)
 ![CSM_Types](https://user-images.githubusercontent.com/60900273/233839543-c4afd851-50df-4d3f-8380-616e5bad27f0.png)
 
-
-
-## Analysis
-
-## Conclusion
+### Analysis
