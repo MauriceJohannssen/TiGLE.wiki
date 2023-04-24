@@ -47,11 +47,13 @@ The goal of the second test was to measure the impact of percentage-closer filte
 The first test uses no PCF, the second uses a 3x3 sample area with an offset of one texel, and the third uses a 5x5 sample area with an offset of one texel. It is also important to know that the PCF does not differ in the way it is implemented in both techniques, since the sampling is done on one map and, using CSM, is done on the selected shadow map based on the fragment's depth value. It was done to get an overall estimate and to visually see the impact of the filtering on less detailed shadow maps.
 
 ### Shadowmapping
-![SM_PCF_C](https://user-images.githubusercontent.com/60900273/233839455-885e0645-089f-4cb0-94d8-5d846573e08b.png)
-![SM_Types - Copy](https://user-images.githubusercontent.com/60900273/233839461-06cb8808-130b-4e1e-abae-d0bf7aaf4271.png)
+<img src="https://user-images.githubusercontent.com/60900273/233839455-885e0645-089f-4cb0-94d8-5d846573e08b.png" width="600">
+<img src="https://user-images.githubusercontent.com/60900273/233839461-06cb8808-130b-4e1e-abae-d0bf7aaf4271.png" width="600">
 
 ### Cascaded Shadowmapping
-![CSM_PCF_C](https://user-images.githubusercontent.com/60900273/233839513-a50044b2-a04b-4952-9626-915191d7abee.png)
-![CSM_Types](https://user-images.githubusercontent.com/60900273/233839543-c4afd851-50df-4d3f-8380-616e5bad27f0.png)
+<img src="https://user-images.githubusercontent.com/60900273/233839513-a50044b2-a04b-4952-9626-915191d7abee.png" width="600">
+<img src="https://user-images.githubusercontent.com/60900273/233839543-c4afd851-50df-4d3f-8380-616e5bad27f0.png" width="600">
 
 ### Analysis
+As empirically evident, the change in framerates using conventional shadow mapping, compared to CSM is identical. In both methods increasing the sample area resulted in a drop of ~2 FPS for the 3x3 sample area and ~4 FPS using the 5x5 area. The expected time complexity of PCF is **O(n^2)**.
+In practice, a sampling area of 3x3 or 5x5 is often sufficient for most cases as larger sampling areas may not provide significant improvements in shadow quality. In fact, using excessively large sampling areas can increase the computational cost of rendering the shadows without providing any noticeable improvement in the final result.
