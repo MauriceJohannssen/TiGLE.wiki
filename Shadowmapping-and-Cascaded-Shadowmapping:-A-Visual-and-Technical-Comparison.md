@@ -61,4 +61,4 @@ In practice, a sampling area of 3x3 or 5x5 is often sufficient for most cases as
 ## Conclusion
 Based on the tests conducted comparing conventional shadow mapping and cascaded shadow mapping, it was found that while conventional shadow mapping provided slightly better performance, cascaded shadow mapping still provided a reasonable level of performance while also offering advantages such as the ability to provide high-quality shadows for larger and more complex scenes. It is also important to note, that CSM will shine especially in scenes with higher complexity and bigger sizes, such as open-world games.
 
-Furthermore, the impact of percentage-closer filtering (PCF) was also tested, with the results indicating that larger sampling areas for PCF may not always provide significant improvements in shadow quality and can result in a drop in frame rates.
+Furthermore, the impact of percentage-closer filtering (PCF) was also tested, with the results indicating that larger sampling areas for PCF will improve the quality of the shadows, but may not always provide significant improvements and can result in a drop in frame rates.
