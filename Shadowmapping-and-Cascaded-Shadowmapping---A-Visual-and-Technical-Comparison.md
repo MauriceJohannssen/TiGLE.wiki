@@ -1,3 +1,5 @@
+![tigle_1](https://user-images.githubusercontent.com/60900273/233838053-c140ff0d-056d-4fda-bc4f-aa3e79784e2c.png)
+
 ## Brief Description
 On this page, I will directly compare various shadow rendering techniques, including shadow mapping, cascaded shadow mapping, and other methods based on their impact on performance and visual quality. This comparison will focus on frametime, a crucial aspect of game performance, and the use of percentage closer filtering (PCF) for creating soft shadows with various sample area sizes.
 
@@ -10,6 +12,8 @@ Other shadow rendering techniques include:
 * Stencil shadow volumes: This method uses the geometry of the scene to create shadow volumes, which are extrusions of the object's silhouette away from the light source. The stencil buffer is then used to determine whether a pixel is inside or outside the shadow volume, creating precise shadows. However, this technique can be computationally expensive, especially for complex scenes.
 
 * Ray tracing: Ray tracing simulates the physics of light by tracing rays from the camera through the scene, calculating the interaction of the rays with the scene's objects. This method produces highly realistic shadows and global illumination but often comes with significant computational costs, making it less suitable for real-time applications.
+
+Evaluation Proposal: Implement shadow mapping and cascaded shadow mapping in the already existing rendering framework I have worked on during the ACMGT minor. I plan to compare both techniques based on visual quality, performance impacts, and necessary resources and its scaling behavior on (1) increasingly complex scenes and varying map resolutions and (2) when softening shadows using percentage-closer filtering (PCF) on a variable quantity of lights.
 
 ## Comparing Frametimes of Shadowmapping and CSM
 
