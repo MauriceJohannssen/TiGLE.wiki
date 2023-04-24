@@ -57,3 +57,8 @@ The first test uses no PCF, the second uses a 3x3 sample area with an offset of 
 ### Analysis
 As empirically evident, the change in framerates using conventional shadow mapping, compared to CSM is virtually identical. In both methods increasing the sample area resulted in a drop of ~2 FPS for the 3x3 sample area and an additional ~4 FPS using the 5x5 area. The expected time complexity of PCF is **O(n^2)**.
 In practice, a sampling area of 3x3 or 5x5 is often sufficient for most cases as larger sampling areas may not provide significant improvements in shadow quality. In fact, using excessively large sampling areas can increase the computational cost of rendering the shadows without providing any noticeable improvement in the final result.
+
+## Conclusion
+Based on the tests conducted comparing conventional shadow mapping and cascaded shadow mapping, it was found that while conventional shadow mapping provided slightly better performance, cascaded shadow mapping still provided a reasonable level of performance while also offering advantages such as the ability to provide high-quality shadows for larger and more complex scenes. It is also important to note, that CSM will shine especially in scenes with higher complexity and bigger sizes, such as open-world games.
+
+Furthermore, the impact of percentage-closer filtering (PCF) was also tested, with the results indicating that larger sampling areas for PCF may not always provide significant improvements in shadow quality and can result in a drop in frame rates.
