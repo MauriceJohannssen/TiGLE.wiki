@@ -44,7 +44,7 @@ The goal of the second test was to measure the impact of percentage-closer filte
 * Sample area
 * Texel size
 
-The first test uses no PCF, the second uses a 3x3 sample area with an offset of one texel, and the third uses a 5x5 sample area with an offset of 1/2 texel.
+The first test uses no PCF, the second uses a 3x3 sample area with an offset of one texel, and the third uses a 5x5 sample area with an offset of one texel. It is also important to know that the PCF does not differ in the way it is implemented in both techniques, since the sampling is done on one map and, using CSM, is done on the selected shadow map based on the fragment's depth value. It was done to get an overall estimate and to visually see the impact of the filtering on less detailed shadow maps.
 
 ### Shadowmapping
 ![SM_PCF_C](https://user-images.githubusercontent.com/60900273/233839455-885e0645-089f-4cb0-94d8-5d846573e08b.png)
