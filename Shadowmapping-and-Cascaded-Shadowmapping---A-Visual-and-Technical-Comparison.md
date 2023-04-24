@@ -7,13 +7,19 @@ Shadow mapping is a widely used technique in computer graphics for rendering sha
 
 Cascaded shadow mapping is an extension of the basic shadow mapping technique, aiming to address some of its limitations, such as resolution constraints and aliasing artifacts. It achieves this by dividing the camera's view frustum into multiple slices or cascades, each with its own shadow map. This results in improved shadow quality for objects closer to the camera while maintaining acceptable performance levels.
 
-Other shadow rendering techniques include:
+**Other shadow rendering techniques include:**
 
-* Stencil shadow volumes: This method uses the geometry of the scene to create shadow volumes, which are extrusions of the object's silhouette away from the light source. The stencil buffer is then used to determine whether a pixel is inside or outside the shadow volume, creating precise shadows. However, this technique can be computationally expensive, especially for complex scenes.
+* **Stencil shadow volumes:** This method uses the geometry of the scene to create shadow volumes, which are extrusions of the object's silhouette away from the light source. The stencil buffer is then used to determine whether a pixel is inside or outside the shadow volume, creating precise shadows. However, this technique can be computationally expensive, especially for complex scenes.
 
-* Ray tracing: Ray tracing simulates the physics of light by tracing rays from the camera through the scene, calculating the interaction of the rays with the scene's objects. This method produces highly realistic shadows and global illumination but often comes with significant computational costs, making it less suitable for real-time applications.
+* **Ray tracing:** Ray tracing simulates the physics of light by tracing rays from the camera through the scene, calculating the interaction of the rays with the scene's objects. This method produces highly realistic shadows and global illumination but often comes with significant computational costs, making it less suitable for real-time applications.
 
-Evaluation Proposal: Implement shadow mapping and cascaded shadow mapping in the already existing rendering framework I have worked on during the ACMGT minor. I plan to compare both techniques based on visual quality, performance impacts, and necessary resources and its scaling behavior on (1) increasingly complex scenes and varying map resolutions and (2) when softening shadows using percentage-closer filtering (PCF) on a variable quantity of lights.
+**References:**
+The current implementation is based on a multitude of tutorials such as [Cascaded Shadowmapping on LearnOpenGL](https://learnopengl.com/Guest-Articles/2021/CSM) and [Tutorial 16: Shadow mapping on opengl-tutorial](https://www.opengl-tutorial.org/intermediate-tutorials/tutorial-16-shadow-mapping/) and [Common Techniques to Improve Shadow Depth Maps by Mircosoft](https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps)
+
+**Evaluation Proposal:** Implement shadow mapping and cascaded shadow mapping in the already existing rendering framework I have worked on during the ACMGT minor. I plan to compare both techniques based on visual quality, performance impacts, and necessary resources and their scaling behavior on (1) increasingly complex scenes and varying map resolutions and (2) when softening shadows using percentage-closer filtering (PCF) on a variable quantity of lights.
+
+**Relevance:**
+
 
 ## Comparing Frametimes of Shadowmapping and CSM
 
