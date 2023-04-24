@@ -17,7 +17,7 @@ There is a great range of approaches and practical solutions that were developed
 
 * **Ray tracing:** Ray tracing simulates the physics of light by tracing rays from the camera through the scene, calculating the interaction of the rays with the scene's objects. This method produces highly realistic shadows and global illumination but often comes with significant computational costs, making it less suitable for real-time applications.
 
-**Evaluation Proposal:** Implement shadow mapping and cascaded shadow mapping in the already existing rendering framework I have worked on during the ACMGT minor. I plan to compare both techniques based on visual quality, performance impacts, and necessary resources and their scaling behavior on (1) increasingly complex scenes and varying map resolutions and (2) when softening shadows using percentage-closer filtering (PCF).
+**Evaluation Proposal:** Implement shadow mapping and cascaded shadow mapping in the already existing rendering framework I have worked on during the ACMGT minor. I plan to compare both techniques based on visual quality, performance impacts, and necessary resources and their scaling behavior on (1) complex scenes and varying map resolutions and (2) when softening shadows using percentage-closer filtering (PCF).
 
 **References:**
 The current implementation is based on a multitude of tutorials such as [Cascaded Shadowmapping on LearnOpenGL](https://learnopengl.com/Guest-Articles/2021/CSM) and [Tutorial 16: Shadow mapping on opengl-tutorial](https://www.opengl-tutorial.org/intermediate-tutorials/tutorial-16-shadow-mapping/) and [Common Techniques to Improve Shadow Depth Maps by Mircosoft](https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps)
@@ -29,12 +29,22 @@ The current implementation is based on a multitude of tutorials such as [Cascade
 * Shen, L., Feng, J., &amp; Yang, B. (2013). Exponential soft shadow mapping - Zhejiang University. Exponential Soft Shadow Mapping. Retrieved April 24, 2023, from http://www.cad.zju.edu.cn/home/jqfeng/papers/Exponential%20Soft%20Shadow%20Mapping.pdf 
 
 ## Comparing Frametimes of Shadowmapping and CSM
+The goal of this test was the compare the difference in frame times between using conventional shadow mapping and cascaded shadow mapping. For this, all relevant code of the other method was excluded during compilation. The resolution of the shadow maps was adjusted the create a similar visual fidelity of shadows using both methods. For conventional shadow mapping, one big shadow map with a resolution of 8192x8192 was used in order to provide detailed enough information to sample from.
+
+Using cascaded shadow mapping five different maps were used. One for each cascade with a resolution of 2048x2048.
 
 ![Frametimes](https://user-images.githubusercontent.com/60900273/233839612-edf6c0a7-5689-41f8-b4e3-2888a6ca7c3c.png)
 
 ### Analysis
+As can be seen above, conventional shadow mapping had an average frame time of about **6.7ms**, whereas cascaded shadow mapping was evaluated to an average of about **7.07ms**. This leads to a total absolute difference of about  **0.37ms per frame**. Given the advantages cascaded shadow mapping provides, it is safe to say that CSM is a valid and performance-efficient extension of conventional shadow mapping. Furthermore, it is important to mention that this is a relatively small and simple scene. A bigger scene would potentially require an even higher resolution for a conventional shadow map up to a point where it is now longer reasonable.
 
 ## Comparing PCF using Shadowmapping and CSM
+The goal of the second test was to measure the impact of percentage-closer filtering, which is used to smooth the shadows to prevent hard edges, that would otherwise be visible. The ultimate quality of this method is mostly determined by three factors:
+* Shadow map resolution
+* Sample area
+* Texel size
+
+The first test uses no PCF, the second uses a 3x3 sample area with an offset of one texel, and the third uses a 5x5 sample area with an offset of 1/2 texel.
 
 ### Shadowmapping
 ![SM_PCF_C](https://user-images.githubusercontent.com/60900273/233839455-885e0645-089f-4cb0-94d8-5d846573e08b.png)
